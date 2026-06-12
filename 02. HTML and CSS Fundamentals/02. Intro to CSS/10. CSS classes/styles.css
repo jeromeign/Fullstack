@@ -4,12 +4,13 @@
 
 /* Challenge - part 2: 
 Replace the element selectors with class selectors */
-img {
+.media {
     display: block;
     width: 300px;
+    margin-bottom: 30px
 }
 
-input {
+.search {
     display: block;
     width: 400px;
 }
